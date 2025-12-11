@@ -1,0 +1,30 @@
+Error at test13.am line 80: Double definition of label A
+Error at test13.am line 90: Double definition of label B
+Error at test13.am line 97: Double definition of label C
+Error at test13.am line 104: Double definition of label D
+Error at test13.am line 139: Double definition of label ARR1
+Error at test13.am line 140: Double definition of label ARR2
+Error at test13.am line 152: Double definition of label A
+Error at test13.am line 162: Double definition of label B
+Error at test13.am line 169: Double definition of label C
+Error at test13.am line 176: Double definition of label D
+Error at test13.am line 211: Double definition of label ARR1
+Error at test13.am line 212: Double definition of label ARR2
+Error at test13.am line 224: Double definition of label A
+Error at test13.am line 234: Double definition of label B
+Error at test13.am line 241: Double definition of label C
+Error at test13.am line 248: Double definition of label D
+Error at test13.am line 283: Double definition of label ARR1
+Error at test13.am line 284: Double definition of label ARR2
+Error at test13.am line 296: Double definition of label A
+Error at test13.am line 306: Double definition of label B
+Error at test13.am line 313: Double definition of label C
+Error at test13.am line 320: Double definition of label D
+Error at test13.am line 355: Double definition of label ARR1
+Error at test13.am line 356: Double definition of label ARR2
+Error at test13.am line 368: Double definition of label A
+Error at test13.am line 378: Double definition of label B
+Error at test13.am line 385: Double definition of label C
+Error at test13.am line 392: Double definition of label D
+Error at test13.am line 414: out of memory
+Errors at the first pass stage in test13, didn't continue to the second pass.

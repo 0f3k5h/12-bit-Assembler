@@ -1,0 +1,20 @@
+Error at test12.am line 4: Invalid operand
+Error at test12.am line 5: Missing comma
+Error at test12.am line 7: Invalid operand
+Error at test12.am line 8: Undefined command name
+Error at test12.am line 9: Undefined command name
+Error at test12.am line 11: Extraneous text after end of command
+Error at test12.am line 12: Extraneous text after end of command
+Error at test12.am line 13: Undefined command name
+Error at test12.am line 14: Invalid operand
+Error at test12.am line 15: Double definition of label START
+Error at test12.am line 15: Invalid operand
+Error at test12.am line 17: Undefined command name
+Error at test12.am line 18: Extraneous text after end of command
+Error at test12.am line 19: Extraneous text after end of command
+Error at test12.am line 22: Missing double quotation sign
+Error at test12.am line 23: Invalid operand
+Error at test12.am line 24: Invalid operand
+Error at test12.am line 25: Invalid operand
+Error at test12.am line 26: Missing double quotation sign
+Errors at the first pass stage in test12, didn't continue to the second pass.

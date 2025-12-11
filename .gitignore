@@ -1,0 +1,14 @@
+# Ignore the object folder and executable
+obj/
+assembler
+
+# Ignore output files generated during testing
+tests/*.ob
+tests/*.ext
+tests/*.ent
+tests/*.am
+
+# Editor files
+.vscode/
+*.swp
+*.o
